@@ -1,0 +1,18 @@
+[
+ {
+  "code": "en",
+  "name": "English",
+  "dir": "ltr",
+  "prefix": "",
+  "locale": "en_AE",
+  "short": "EN"
+ },
+ {
+  "code": "ar",
+  "name": "العربية",
+  "dir": "rtl",
+  "prefix": "ar",
+  "locale": "ar_AE",
+  "short": "عربي"
+ }
+]
