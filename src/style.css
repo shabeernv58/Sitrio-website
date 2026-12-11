@@ -126,6 +126,7 @@ section.mint{background:var(--mint-2)}
 .faq details{background:#fff;border-radius:18px;box-shadow:0 1px 0 var(--line),0 14px 34px -28px rgba(14,64,60,.35)}
 .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;font-weight:700;font-size:17px;color:var(--ink);line-height:1.4}
 .faq summary::-webkit-details-marker{display:none}
+.faq summary{-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .faq .pl{width:32px;height:32px;border-radius:10px;background:var(--mint);color:var(--teal);display:flex;align-items:center;justify-content:center;flex:none}
 .faq .pl svg{width:16px;height:16px;transition:transform .2s}
 .faq details[open] .pl{background:var(--teal);color:#fff}
